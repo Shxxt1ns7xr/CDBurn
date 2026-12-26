@@ -5,18 +5,18 @@
 
 A retro-inspired interactive music experience that lets you discover songs, create personalized mixtapes, burn virtual CDs, and share your creations with friends.
 
-## ✨ Features
+##  Features
 
-- 🎵 Search for your favourite songs.
-- 💿 Create custom mixtapes.
-- 🔥 Interactive virtual CD-burning experience.
-- 🎧 Built-in music player with playback controls.
-- 🎨 Retro pixel-art inspired interface.
-- 💌 Add personalized messages to your CDs.
-- 🔗 Share your mixtapes with friends.
-- 📱 Responsive user interface.
+-  Search for your favourite songs.
+-  Create custom mixtapes.
+-  Interactive virtual CD-burning experience.
+-  Built-in music player with playback controls.
+-  Retro pixel-art inspired interface.
+-  Add personalized messages to your CDs.
+-  Share your mixtapes with friends.
+-  Responsive user interface.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - HTML5
 - CSS3
@@ -26,7 +26,7 @@ A retro-inspired interactive music experience that lets you discover songs, crea
 - Google Fonts
 
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Clone the repository
 
@@ -44,7 +44,7 @@ cd burn-cd
 
 Open the project in VS Code and launch `index.html` using Live Server.
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 burn-cd/
@@ -57,12 +57,12 @@ burn-cd/
 └── README.md
 ```
 
-## 🌐 APIs
+##  APIs
 
 - **iTunes Search API** – Music search and track previews.
 - **Deezer API** – Additional music search functionality.
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Custom CD cover designs.
 - User accounts and saved playlists.
@@ -70,7 +70,7 @@ burn-cd/
 - Drag-and-drop playlist management.
 - Additional CD themes.
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions, ideas, and suggestions are welcome!
 
